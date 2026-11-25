@@ -1,0 +1,43 @@
+[
+    {
+    "userId": 1,
+    "userFullname": "Somchai jaidee",
+    "userEmail": "Somchai.jaidee@maill.com",
+    "userAvatar": "/Imgs/1.jpg",
+    "UserRole": "Adminstarator",
+    "userActive": true 
+    },
+    {
+    "userId": 2,
+    "userFullname": "Somded soma-rom",
+    "userEmail": "Somded.sr@maill.com",
+    "userAvatar": "/Imgs/2.jpg",
+    "UserRole": "staff",
+    "userActive": true 
+    },
+    {
+    "userId": 3,
+    "userFullname": "Somjai jaihai",
+    "userEmail": "Somjai.jh@maill.com",
+    "userAvatar": "/Imgs/3.jpg",
+    "UserRole": "staff",
+    "userActive": true 
+    },
+    {
+    "userId": 4,
+    "userFullname": "Nimith Sawaengsiripol",
+    "userEmail": "Nimith.sa@maill.com",
+    "userAvatar": "/Imgs/4.jpg",
+    "UserRole": "Adminstarator",
+    "userActive": true 
+    },
+    {
+    "userId": 5,
+    "userFullname": "jae see",
+    "userEmail": "jae.se@maill.com",
+    "userAvatar": "/Imgs/5.jpg",
+    "UserRole": "staff",
+    "userActive": true 
+    }
+
+]
